@@ -54,11 +54,27 @@ void Draw_Brush(int sides){
     Free_Brush( b );
 }
 
+typedef struct winding_s {
+    const char* edg1 = "|";
+    const char* edg2 = "--";
+    const char* edg3 = "-|";
+}winding_t;
+
 void DrawBrush_Patch( brush_t* b ) {
     int pnts[3] = { 1, 2, 3 }; // 3 points on a brush patch
+    winding_t* w = (winding_t*)malloc(sizeof(*w));
+    if( w == NULL ){
+        std::cout << "Winding Is Null" << std::endl;
+        return;
+    }
+    b = Alloc_Brush();
+    for( int i = 0; i < 3; i++ ) {
+        std::cout << pnts[i] << std::endl;
+    }
 }
 
 int main() {
-    Draw_Brush( 3 );
+    brush_t * b;
+    DrawBrush_Patch( b );
     return 0;
 }
