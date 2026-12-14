@@ -69,6 +69,18 @@ void DrawBrush_Patch( brush_t* b ) {
     }
     b = Alloc_Brush();
     for( int i = 0; i < 3; i++ ) {
+        b->sides[0] = pnts[i - 3];
+        b->sides[1] = pnts[i - 2];
+        b->sides[2] = pnts[i - 1];
+        if( b->sides[0] ) {
+            *w->edg1;
+        }
+        if( b->sides[1] ){
+            *w->edg2;
+        }
+        if( b->sides[2] ){
+            *w->edg3;
+        }
         std::cout << pnts[i] << std::endl;
     }
 }
