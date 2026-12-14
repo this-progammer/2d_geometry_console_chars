@@ -85,7 +85,7 @@ void DrawBrush_Patch( brush_t* b ) {
 }
 
 int main() {
-    brush_t * b;
+    brush_t* b;
     DrawBrush_Patch( b );
     return 0;
 }
