@@ -46,7 +46,10 @@ void Draw_Brush(int sides){
                 std::cout << "Dummy Brush!" << std::endl;
                 return;
             }
-        std::cout << bsides << std::endl;
+        int w[3] = { b->side = 1, b->side = 2, b->side = 3 };
+        for( int i = 0; i < 3; i++ ) {
+            std::cout << w[i] << std::endl;
+        }
     }
     Free_Brush( b );
 }
