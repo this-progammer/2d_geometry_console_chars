@@ -29,11 +29,24 @@ void Draw_Brush(int sides){
         return;
     }
     if( sides == 3 ) {
-        for( int i = 0; i < 4; i++ ) {
-            for( ;; b->sides[i] ) {
-                std::cout << sd << std::endl;
-            }
+        if( b->side == 1 ) {
+            std::cout << "|";
         }
+        if( b->side == 2 ) {
+            std::cout << "__";
+        }
+        if( b->side == 3 ){
+            std::cout << "|";
+        }
+        if( b->side == 4 ) {
+            std::cout << "---";
+        }
+        int bsides = ( b->sides[b->side] * ( b->sides[b->side = 2] + b->sides[b->side = 3] ) ); 
+            if( bsides == 0 ){
+                std::cout << "Dummy Brush!" << std::endl;
+                return;
+            }
+        std::cout << bsides << std::endl;
     }
     Free_Brush( b );
 }
