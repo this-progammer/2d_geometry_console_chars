@@ -54,6 +54,10 @@ void Draw_Brush(int sides){
     Free_Brush( b );
 }
 
+void DrawBrush_Patch( brush_t* b ) {
+    int pnts[3] = { 1, 2, 3 }; // 3 points on a brush patch
+}
+
 int main() {
     Draw_Brush( 3 );
     return 0;
