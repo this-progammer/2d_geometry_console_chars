@@ -3,6 +3,7 @@
 //
 // 2d brush in terminal using characters
 
+
 typedef struct brush_s {
     const char* name;
     int sides[4];
@@ -68,20 +69,21 @@ void DrawBrush_Patch( brush_t* b ) {
         return;
     }
     b = Alloc_Brush();
+    b->name = "dummy_brush";
     for( int i = 0; i < 3; i++ ) {
         b->sides[0] = pnts[i - 3];
         b->sides[1] = pnts[i - 2];
         b->sides[2] = pnts[i - 1];
-        if( b->sides[0] ) {
-            *w->edg1;
-        }
-        if( b->sides[1] ){
-            *w->edg2;
-        }
-        if( b->sides[2] ){
-            *w->edg3;
-        }
-        std::cout << pnts[i] << std::endl;
+        std::cout << "Brush Patch Edge : ( " << pnts[i] << " ) " << "For Brush : ( '" << b->name << "' ) " << std::endl;
+    }
+    for(;; b->sides[0] ) {
+        std::cout << w->edg1 << std::endl;
+    }
+    for(;; b->sides[1] ) {
+        std::cout << w->edg2 << std::endl;
+    }
+    for(;; b->sides[2] ) {
+        std::cout << w->edg3 << std::endl;
     }
 }
 
