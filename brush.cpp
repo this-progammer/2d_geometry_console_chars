@@ -68,22 +68,19 @@ void DrawBrush_Patch( brush_t* b ) {
         std::cout << "Winding Is Null" << std::endl;
         return;
     }
+    char edges[3] = { '|', '/', '_' };
     b = Alloc_Brush();
     b->name = "dummy_brush";
     for( int i = 0; i < 3; i++ ) {
-        b->sides[0] = pnts[i - 3];
-        b->sides[1] = pnts[i - 2];
-        b->sides[2] = pnts[i - 1];
+        b->sides[0] = pnts[( i - 3 )];
+        b->sides[1] = pnts[( i - 2 )];
+        b->sides[2] = pnts[( i - 1 )];
         std::cout << "Brush Patch Edge : ( " << pnts[i] << " ) " << "For Brush : ( '" << b->name << "' ) " << std::endl;
     }
-    for(;; b->sides[0] ) {
-        std::cout << w->edg1 << std::endl;
-    }
-    for(;; b->sides[1] ) {
-        std::cout << w->edg2 << std::endl;
-    }
-    for(;; b->sides[2] ) {
-        std::cout << w->edg3 << std::endl;
+    for( int j = 0; j < 3; j++ ){
+         for(int e = 0; e <= 2; e++) {
+             std::cout << edges[0] << edges[2] << edges[1] << "  ->  " << b->name << std::endl;
+        }   
     }
 }
 
